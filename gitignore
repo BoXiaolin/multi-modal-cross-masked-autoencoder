@@ -1,0 +1,18 @@
+# data stays out of the repository
+*.npz
+*.npy
+*.pkl
+*.csv
+preprocessed_data/
+
+# checkpoints and logs
+*.pth
+*.pt
+moca_checkpoints/
+*.log
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
