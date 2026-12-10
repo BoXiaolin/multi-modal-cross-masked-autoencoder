@@ -24,7 +24,7 @@ from torch.utils.data import DataLoader, Dataset
 
 
 # ============================================================================
-# 1. Dataset (只使用前3个channels: CGM, Heart Rate, Stress)
+# 1. Dataset (Use 3 channels: CGM, Heart Rate, Stress)
 # ============================================================================
 
 class PhysiologicalDatasetMultiModal(Dataset):
